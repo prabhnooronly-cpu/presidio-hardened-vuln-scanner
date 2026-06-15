@@ -1,5 +1,5 @@
 # Runtime requirements for the scanner and exploit tools
-requests>=2.31
+requests>=2.34.2
 beautifulsoup4>=4.12
 # For the fixed app
 flask>=3.0
